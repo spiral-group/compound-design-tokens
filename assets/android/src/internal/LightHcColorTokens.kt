@@ -243,7 +243,7 @@ object LightHcColorTokens {
     val colorGreen600 = Color(0xff0bc491)
     val colorGreen700 = Color(0xff00a27c)
     val colorGreen800 = Color(0xff008268)
-    val colorGreen900 = Color(0xff2d8659)
+    val colorGreen900 = Color(0xff2a7d53)
     val colorLime100 = Color(0xfff1fcee)
     val colorLime1000 = Color(0xff004f00)
     val colorLime1100 = Color(0xff47663b)

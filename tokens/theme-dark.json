@@ -11,792 +11,792 @@
       "100": {
         "value": "#060606",
         "type": "color",
-        "description": "WCAG: 1.03"
+        "description": "WCAG: 1.04"
       },
       "200": {
         "value": "#1C1C1E",
         "type": "color",
-        "description": "WCAG: 1.06"
+        "description": "WCAG: 1.23"
       },
       "300": {
         "value": "#2C2C2E",
         "type": "color",
-        "description": "WCAG: 1.12"
+        "description": "WCAG: 1.51"
       },
       "400": {
         "value": "#323234",
         "type": "color",
-        "description": "WCAG: 1.25"
+        "description": "WCAG: 1.64"
       },
       "500": {
         "value": "#38383A",
         "type": "color",
-        "description": "WCAG: 1.5"
+        "description": "WCAG: 1.79"
       },
       "600": {
         "value": "#48484A",
         "type": "color",
-        "description": "WCAG: 1.75"
+        "description": "WCAG: 2.30"
       },
       "700": {
         "value": "#545456",
         "type": "color",
-        "description": "WCAG: 2.25"
+        "description": "WCAG: 2.78"
       },
       "800": {
         "value": "#6C6C70",
         "type": "color",
-        "description": "WCAG: 3.5"
+        "description": "WCAG: 4.02"
       },
       "900": {
         "value": "#8E8E93",
         "type": "color",
-        "description": "WCAG: 5.25"
+        "description": "WCAG: 6.44"
       },
       "1000": {
         "value": "#98989F",
         "type": "color",
-        "description": "WCAG: 6.5"
+        "description": "WCAG: 7.33"
       },
       "1100": {
         "value": "#A3A3A9",
         "type": "color",
-        "description": "WCAG: 8"
+        "description": "WCAG: 8.37"
       },
       "1200": {
         "value": "#AEAEB2",
         "type": "color",
-        "description": "WCAG: 10.5"
+        "description": "WCAG: 9.50"
       },
       "1300": {
         "value": "#E5E5EA",
         "type": "color",
-        "description": "WCAG: 13.75"
+        "description": "WCAG: 16.73"
       },
       "1400": {
         "value": "#FFFFFF",
         "type": "color",
-        "description": "WCAG: 16"
+        "description": "WCAG: 21.00"
       }
     },
     "red": {
       "100": {
         "value": "#370000",
         "type": "color",
-        "description": "WCAG: 1.03"
+        "description": "WCAG: 1.16"
       },
       "200": {
         "value": "#3e0000",
         "type": "color",
-        "description": "WCAG: 1.06"
+        "description": "WCAG: 1.20"
       },
       "300": {
         "value": "#470000",
         "type": "color",
-        "description": "WCAG: 1.12"
+        "description": "WCAG: 1.27"
       },
       "400": {
         "value": "#590000",
         "type": "color",
-        "description": "WCAG: 1.25"
+        "description": "WCAG: 1.42"
       },
       "500": {
         "value": "#710000",
         "type": "color",
-        "description": "WCAG: 1.5"
+        "description": "WCAG: 1.70"
       },
       "600": {
         "value": "#830009",
         "type": "color",
-        "description": "WCAG: 1.75"
+        "description": "WCAG: 1.97"
       },
       "700": {
         "value": "#9f0d1e",
         "type": "color",
-        "description": "WCAG: 2.25"
+        "description": "WCAG: 2.55"
       },
       "800": {
         "value": "#d1212a",
         "type": "color",
-        "description": "WCAG: 3.5"
+        "description": "WCAG: 3.96"
       },
       "900": {
         "value": "#D14545",
         "type": "color",
-        "description": "WCAG: 5.25"
+        "description": "WCAG: 4.65"
       },
       "1000": {
-        "value": "#D95353",
+        "value": "#DB6060",
         "type": "color",
-        "description": "WCAG: 6.5"
+        "description": "WCAG: 5.85"
       },
       "1100": {
-        "value": "#E06060",
+        "value": "#E57B7B",
         "type": "color",
-        "description": "WCAG: 8"
+        "description": "WCAG: 7.45"
       },
       "1200": {
         "value": "#ffaea4",
         "type": "color",
-        "description": "WCAG: 10.5"
+        "description": "WCAG: 11.84"
       },
       "1300": {
         "value": "#ffd4cd",
         "type": "color",
-        "description": "WCAG: 13.75"
+        "description": "WCAG: 15.55"
       },
       "1400": {
         "value": "#ffe9e6",
         "type": "color",
-        "description": "WCAG: 16"
+        "description": "WCAG: 18.05"
       }
     },
     "orange": {
       "100": {
         "value": "#010D1A",
         "type": "color",
-        "description": "WCAG: 1.03"
+        "description": "WCAG: 1.07"
       },
       "200": {
         "value": "#2C2C2E",
         "type": "color",
-        "description": "WCAG: 1.06"
+        "description": "WCAG: 1.51"
       },
       "300": {
         "value": "#322A1D",
         "type": "color",
-        "description": "WCAG: 1.12"
+        "description": "WCAG: 1.48"
       },
       "400": {
         "value": "#032547",
         "type": "color",
-        "description": "WCAG: 1.25"
+        "description": "WCAG: 1.36"
       },
       "500": {
         "value": "#0A84FF",
         "type": "color",
-        "description": "WCAG: 1.5"
+        "description": "WCAG: 5.76"
       },
       "600": {
         "value": "#0A84FF",
         "type": "color",
-        "description": "WCAG: 1.75"
+        "description": "WCAG: 5.76"
       },
       "700": {
         "value": "#06498C",
         "type": "color",
-        "description": "WCAG: 2.25"
+        "description": "WCAG: 2.34"
       },
       "800": {
         "value": "#4DA2FF",
         "type": "color",
-        "description": "WCAG: 3.5"
+        "description": "WCAG: 7.93"
       },
       "900": {
         "value": "#2E6BE6",
         "type": "color",
-        "description": "WCAG: 5.25"
+        "description": "WCAG: 4.36"
       },
       "1000": {
         "value": "#2A61CF",
         "type": "color",
-        "description": "WCAG: 6.5"
+        "description": "WCAG: 3.71"
       },
       "1100": {
         "value": "#2455B5",
         "type": "color",
-        "description": "WCAG: 8"
+        "description": "WCAG: 3.04"
       },
       "1200": {
         "value": "#E3C39A",
         "type": "color",
-        "description": "WCAG: 10.5"
+        "description": "WCAG: 12.54"
       },
       "1300": {
         "value": "#6CB2FF",
         "type": "color",
-        "description": "WCAG: 13.75"
+        "description": "WCAG: 9.45"
       },
       "1400": {
         "value": "#FFFFFF",
         "type": "color",
-        "description": "WCAG: 16"
+        "description": "WCAG: 21.00"
       }
     },
     "yellow": {
       "100": {
         "value": "#360000",
         "type": "color",
-        "description": "WCAG: 1.03"
+        "description": "WCAG: 1.16"
       },
       "200": {
         "value": "#3a0300",
         "type": "color",
-        "description": "WCAG: 1.06"
+        "description": "WCAG: 1.19"
       },
       "300": {
         "value": "#410900",
         "type": "color",
-        "description": "WCAG: 1.12"
+        "description": "WCAG: 1.26"
       },
       "400": {
         "value": "#4c1400",
         "type": "color",
-        "description": "WCAG: 1.25"
+        "description": "WCAG: 1.41"
       },
       "500": {
         "value": "#5c2400",
         "type": "color",
-        "description": "WCAG: 1.5"
+        "description": "WCAG: 1.71"
       },
       "600": {
         "value": "#682e03",
         "type": "color",
-        "description": "WCAG: 1.75"
+        "description": "WCAG: 1.98"
       },
       "700": {
         "value": "#7c3e02",
         "type": "color",
-        "description": "WCAG: 2.25"
+        "description": "WCAG: 2.55"
       },
       "800": {
         "value": "#9d5b00",
         "type": "color",
-        "description": "WCAG: 3.5"
+        "description": "WCAG: 3.93"
       },
       "900": {
         "value": "#bc7a00",
         "type": "color",
-        "description": "WCAG: 5.25"
+        "description": "WCAG: 5.92"
       },
       "1000": {
         "value": "#cc8c00",
         "type": "color",
-        "description": "WCAG: 6.5"
+        "description": "WCAG: 7.32"
       },
       "1100": {
         "value": "#db9f00",
         "type": "color",
-        "description": "WCAG: 8"
+        "description": "WCAG: 8.97"
       },
       "1200": {
         "value": "#efbb0b",
         "type": "color",
-        "description": "WCAG: 10.5"
+        "description": "WCAG: 11.78"
       },
       "1300": {
         "value": "#fedb58",
         "type": "color",
-        "description": "WCAG: 13.75"
+        "description": "WCAG: 15.49"
       },
       "1400": {
         "value": "#ffedb1",
         "type": "color",
-        "description": "WCAG: 16"
+        "description": "WCAG: 18.00"
       }
     },
     "lime": {
       "100": {
         "value": "#001b00",
         "type": "color",
-        "description": "WCAG: 1.03"
+        "description": "WCAG: 1.16"
       },
       "200": {
         "value": "#002000",
         "type": "color",
-        "description": "WCAG: 1.06"
+        "description": "WCAG: 1.21"
       },
       "300": {
         "value": "#26301F",
         "type": "color",
-        "description": "WCAG: 1.12"
+        "description": "WCAG: 1.52"
       },
       "400": {
         "value": "#003000",
         "type": "color",
-        "description": "WCAG: 1.25"
+        "description": "WCAG: 1.42"
       },
       "500": {
         "value": "#003e00",
         "type": "color",
-        "description": "WCAG: 1.5"
+        "description": "WCAG: 1.69"
       },
       "600": {
         "value": "#004a00",
         "type": "color",
-        "description": "WCAG: 1.75"
+        "description": "WCAG: 1.98"
       },
       "700": {
         "value": "#005c00",
         "type": "color",
-        "description": "WCAG: 2.25"
+        "description": "WCAG: 2.53"
       },
       "800": {
         "value": "#1d7c13",
         "type": "color",
-        "description": "WCAG: 3.5"
+        "description": "WCAG: 3.94"
       },
       "900": {
         "value": "#389b20",
         "type": "color",
-        "description": "WCAG: 5.25"
+        "description": "WCAG: 5.88"
       },
       "1000": {
         "value": "#47ad26",
         "type": "color",
-        "description": "WCAG: 6.5"
+        "description": "WCAG: 7.27"
       },
       "1100": {
         "value": "#A9C495",
         "type": "color",
-        "description": "WCAG: 8"
+        "description": "WCAG: 11.02"
       },
       "1200": {
         "value": "#77d94f",
         "type": "color",
-        "description": "WCAG: 10.5"
+        "description": "WCAG: 11.82"
       },
       "1300": {
         "value": "#b6eca3",
         "type": "color",
-        "description": "WCAG: 13.75"
+        "description": "WCAG: 15.52"
       },
       "1400": {
         "value": "#daf6d0",
         "type": "color",
-        "description": "WCAG: 16"
+        "description": "WCAG: 18.07"
       }
     },
     "green": {
       "100": {
         "value": "#001c0b",
         "type": "color",
-        "description": "WCAG: 1.03"
+        "description": "WCAG: 1.17"
       },
       "200": {
         "value": "#001f0e",
         "type": "color",
-        "description": "WCAG: 1.06"
+        "description": "WCAG: 1.20"
       },
       "300": {
         "value": "#002513",
         "type": "color",
-        "description": "WCAG: 1.12"
+        "description": "WCAG: 1.27"
       },
       "400": {
         "value": "#002e1b",
         "type": "color",
-        "description": "WCAG: 1.25"
+        "description": "WCAG: 1.41"
       },
       "500": {
         "value": "#003d29",
         "type": "color",
-        "description": "WCAG: 1.5"
+        "description": "WCAG: 1.70"
       },
       "600": {
         "value": "#004832",
         "type": "color",
-        "description": "WCAG: 1.75"
+        "description": "WCAG: 1.97"
       },
       "700": {
         "value": "#005a43",
         "type": "color",
-        "description": "WCAG: 2.25"
+        "description": "WCAG: 2.54"
       },
       "800": {
         "value": "#007a62",
         "type": "color",
-        "description": "WCAG: 3.5"
+        "description": "WCAG: 3.96"
       },
       "900": {
         "value": "#4DB87E",
         "type": "color",
-        "description": "WCAG: 5.25"
+        "description": "WCAG: 8.47"
       },
       "1000": {
         "value": "#17ac84",
         "type": "color",
-        "description": "WCAG: 6.5"
+        "description": "WCAG: 7.27"
       },
       "1100": {
         "value": "#1fc090",
         "type": "color",
-        "description": "WCAG: 8"
+        "description": "WCAG: 9.00"
       },
       "1200": {
         "value": "#72d5ae",
         "type": "color",
-        "description": "WCAG: 10.5"
+        "description": "WCAG: 11.84"
       },
       "1300": {
         "value": "#b5e8d1",
         "type": "color",
-        "description": "WCAG: 13.75"
+        "description": "WCAG: 15.43"
       },
       "1400": {
         "value": "#d9f4e7",
         "type": "color",
-        "description": "WCAG: 16"
+        "description": "WCAG: 18.04"
       }
     },
     "cyan": {
       "100": {
         "value": "#001144",
         "type": "color",
-        "description": "WCAG: 1.03"
+        "description": "WCAG: 1.16"
       },
       "200": {
         "value": "#001448",
         "type": "color",
-        "description": "WCAG: 1.06"
+        "description": "WCAG: 1.19"
       },
       "300": {
         "value": "#1D2E2C",
         "type": "color",
-        "description": "WCAG: 1.12"
+        "description": "WCAG: 1.48"
       },
       "400": {
         "value": "#002559",
         "type": "color",
-        "description": "WCAG: 1.25"
+        "description": "WCAG: 1.41"
       },
       "500": {
         "value": "#003468",
         "type": "color",
-        "description": "WCAG: 1.5"
+        "description": "WCAG: 1.69"
       },
       "600": {
         "value": "#003f75",
         "type": "color",
-        "description": "WCAG: 1.75"
+        "description": "WCAG: 1.97"
       },
       "700": {
         "value": "#005188",
         "type": "color",
-        "description": "WCAG: 2.25"
+        "description": "WCAG: 2.53"
       },
       "800": {
         "value": "#0271aa",
         "type": "color",
-        "description": "WCAG: 3.5"
+        "description": "WCAG: 3.95"
       },
       "900": {
         "value": "#0093be",
         "type": "color",
-        "description": "WCAG: 5.25"
+        "description": "WCAG: 5.92"
       },
       "1000": {
         "value": "#02a7c6",
         "type": "color",
-        "description": "WCAG: 6.5"
+        "description": "WCAG: 7.35"
       },
       "1100": {
         "value": "#8FC4BE",
         "type": "color",
-        "description": "WCAG: 8"
+        "description": "WCAG: 10.81"
       },
       "1200": {
         "value": "#78d0dc",
         "type": "color",
-        "description": "WCAG: 10.5"
+        "description": "WCAG: 11.85"
       },
       "1300": {
         "value": "#b8e5eb",
         "type": "color",
-        "description": "WCAG: 13.75"
+        "description": "WCAG: 15.45"
       },
       "1400": {
         "value": "#dbf2f5",
         "type": "color",
-        "description": "WCAG: 16"
+        "description": "WCAG: 18.03"
       }
     },
     "blue": {
       "100": {
         "value": "#00055a",
         "type": "color",
-        "description": "WCAG: 1.03"
+        "description": "WCAG: 1.17"
       },
       "200": {
         "value": "#00095d",
         "type": "color",
-        "description": "WCAG: 1.06"
+        "description": "WCAG: 1.20"
       },
       "300": {
         "value": "#001264",
         "type": "color",
-        "description": "WCAG: 1.12"
+        "description": "WCAG: 1.27"
       },
       "400": {
         "value": "#001e6f",
         "type": "color",
-        "description": "WCAG: 1.25"
+        "description": "WCAG: 1.42"
       },
       "500": {
         "value": "#062d80",
         "type": "color",
-        "description": "WCAG: 1.5"
+        "description": "WCAG: 1.69"
       },
       "600": {
         "value": "#083891",
         "type": "color",
-        "description": "WCAG: 1.75"
+        "description": "WCAG: 1.98"
       },
       "700": {
         "value": "#0b49ab",
         "type": "color",
-        "description": "WCAG: 2.25"
+        "description": "WCAG: 2.56"
       },
       "800": {
         "value": "#0e67d9",
         "type": "color",
-        "description": "WCAG: 3.5"
+        "description": "WCAG: 3.96"
       },
       "900": {
         "value": "#4187eb",
         "type": "color",
-        "description": "WCAG: 5.25"
+        "description": "WCAG: 5.89"
       },
       "1000": {
         "value": "#5e99f0",
         "type": "color",
-        "description": "WCAG: 6.5"
+        "description": "WCAG: 7.29"
       },
       "1100": {
         "value": "#7aacf4",
         "type": "color",
-        "description": "WCAG: 8"
+        "description": "WCAG: 9.03"
       },
       "1200": {
         "value": "#a1c4f8",
         "type": "color",
-        "description": "WCAG: 10.5"
+        "description": "WCAG: 11.77"
       },
       "1300": {
         "value": "#cbdffc",
         "type": "color",
-        "description": "WCAG: 13.75"
+        "description": "WCAG: 15.50"
       },
       "1400": {
         "value": "#e4eefe",
         "type": "color",
-        "description": "WCAG: 16"
+        "description": "WCAG: 17.96"
       }
     },
     "purple": {
       "100": {
         "value": "#1a0055",
         "type": "color",
-        "description": "WCAG: 1.03"
+        "description": "WCAG: 1.18"
       },
       "200": {
         "value": "#1c005a",
         "type": "color",
-        "description": "WCAG: 1.06"
+        "description": "WCAG: 1.20"
       },
       "300": {
         "value": "#272238",
         "type": "color",
-        "description": "WCAG: 1.12"
+        "description": "WCAG: 1.37"
       },
       "400": {
         "value": "#2c0080",
         "type": "color",
-        "description": "WCAG: 1.25"
+        "description": "WCAG: 1.42"
       },
       "500": {
         "value": "#3d009e",
         "type": "color",
-        "description": "WCAG: 1.5"
+        "description": "WCAG: 1.69"
       },
       "600": {
         "value": "#4a0db1",
         "type": "color",
-        "description": "WCAG: 1.75"
+        "description": "WCAG: 1.98"
       },
       "700": {
         "value": "#5a27c6",
         "type": "color",
-        "description": "WCAG: 2.25"
+        "description": "WCAG: 2.54"
       },
       "800": {
         "value": "#7849ec",
         "type": "color",
-        "description": "WCAG: 3.5"
+        "description": "WCAG: 3.96"
       },
       "900": {
         "value": "#9171f9",
         "type": "color",
-        "description": "WCAG: 5.25"
+        "description": "WCAG: 5.93"
       },
       "1000": {
         "value": "#9e87fc",
         "type": "color",
-        "description": "WCAG: 6.5"
+        "description": "WCAG: 7.33"
       },
       "1100": {
         "value": "#C9BEE0",
         "type": "color",
-        "description": "WCAG: 8"
+        "description": "WCAG: 11.93"
       },
       "1200": {
         "value": "#c4baff",
         "type": "color",
-        "description": "WCAG: 10.5"
+        "description": "WCAG: 11.81"
       },
       "1300": {
         "value": "#dedaff",
         "type": "color",
-        "description": "WCAG: 13.75"
+        "description": "WCAG: 15.58"
       },
       "1400": {
         "value": "#eeebff",
         "type": "color",
-        "description": "WCAG: 16"
+        "description": "WCAG: 17.96"
       }
     },
     "fuchsia": {
       "100": {
         "value": "#28003d",
         "type": "color",
-        "description": "WCAG: 1.03"
+        "description": "WCAG: 1.16"
       },
       "200": {
         "value": "#2e0044",
         "type": "color",
-        "description": "WCAG: 1.06"
+        "description": "WCAG: 1.20"
       },
       "300": {
         "value": "#33222A",
         "type": "color",
-        "description": "WCAG: 1.12"
+        "description": "WCAG: 1.40"
       },
       "400": {
         "value": "#46005e",
         "type": "color",
-        "description": "WCAG: 1.25"
+        "description": "WCAG: 1.42"
       },
       "500": {
         "value": "#560f6f",
         "type": "color",
-        "description": "WCAG: 1.5"
+        "description": "WCAG: 1.69"
       },
       "600": {
         "value": "#65177d",
         "type": "color",
-        "description": "WCAG: 1.75"
+        "description": "WCAG: 1.97"
       },
       "700": {
         "value": "#7d2394",
         "type": "color",
-        "description": "WCAG: 2.25"
+        "description": "WCAG: 2.54"
       },
       "800": {
         "value": "#aa36ba",
         "type": "color",
-        "description": "WCAG: 3.5"
+        "description": "WCAG: 3.95"
       },
       "900": {
         "value": "#c560cf",
         "type": "color",
-        "description": "WCAG: 5.25"
+        "description": "WCAG: 5.95"
       },
       "1000": {
         "value": "#cf78d7",
         "type": "color",
-        "description": "WCAG: 6.5"
+        "description": "WCAG: 7.32"
       },
       "1100": {
         "value": "#DBA3B4",
         "type": "color",
-        "description": "WCAG: 8"
+        "description": "WCAG: 9.91"
       },
       "1200": {
         "value": "#e5b1e9",
         "type": "color",
-        "description": "WCAG: 10.5"
+        "description": "WCAG: 11.80"
       },
       "1300": {
         "value": "#f1d4f3",
         "type": "color",
-        "description": "WCAG: 13.75"
+        "description": "WCAG: 15.45"
       },
       "1400": {
         "value": "#f8e9f9",
         "type": "color",
-        "description": "WCAG: 16"
+        "description": "WCAG: 18.01"
       }
     },
     "pink": {
       "100": {
         "value": "#37000f",
         "type": "color",
-        "description": "WCAG: 1.03"
+        "description": "WCAG: 1.17"
       },
       "200": {
         "value": "#3c0012",
         "type": "color",
-        "description": "WCAG: 1.06"
+        "description": "WCAG: 1.20"
       },
       "300": {
         "value": "#342420",
         "type": "color",
-        "description": "WCAG: 1.12"
+        "description": "WCAG: 1.42"
       },
       "400": {
         "value": "#550024",
         "type": "color",
-        "description": "WCAG: 1.25"
+        "description": "WCAG: 1.41"
       },
       "500": {
         "value": "#6d0036",
         "type": "color",
-        "description": "WCAG: 1.5"
+        "description": "WCAG: 1.70"
       },
       "600": {
         "value": "#7c0c41",
         "type": "color",
-        "description": "WCAG: 1.75"
+        "description": "WCAG: 1.99"
       },
       "700": {
         "value": "#99114f",
         "type": "color",
-        "description": "WCAG: 2.25"
+        "description": "WCAG: 2.55"
       },
       "800": {
         "value": "#ce1865",
         "type": "color",
-        "description": "WCAG: 3.5"
+        "description": "WCAG: 3.94"
       },
       "900": {
         "value": "#f4427d",
         "type": "color",
-        "description": "WCAG: 5.25"
+        "description": "WCAG: 5.92"
       },
       "1000": {
         "value": "#fa658f",
         "type": "color",
-        "description": "WCAG: 6.5"
+        "description": "WCAG: 7.32"
       },
       "1100": {
         "value": "#DFA893",
         "type": "color",
-        "description": "WCAG: 8"
+        "description": "WCAG: 10.16"
       },
       "1200": {
         "value": "#ffabbe",
         "type": "color",
-        "description": "WCAG: 10.5"
+        "description": "WCAG: 11.82"
       },
       "1300": {
         "value": "#ffd2dc",
         "type": "color",
-        "description": "WCAG: 13.75"
+        "description": "WCAG: 15.50"
       },
       "1400": {
         "value": "#ffe8ed",
         "type": "color",
-        "description": "WCAG: 16"
+        "description": "WCAG: 18.02"
       }
     },
     "alpha": {
@@ -948,27 +948,27 @@
         "100": {
           "value": "#010B14",
           "type": "color",
-          "description": "WCAG: 1.03 Opacity: 1"
+          "description": "WCAG: 1.06 Opacity: 1"
         },
         "200": {
           "value": "#010D1A",
           "type": "color",
-          "description": "WCAG: 1.06 Opacity: 1"
+          "description": "WCAG: 1.07 Opacity: 1"
         },
         "300": {
           "value": "#011224",
           "type": "color",
-          "description": "WCAG: 1.12 Opacity: 1"
+          "description": "WCAG: 1.11 Opacity: 1"
         },
         "400": {
           "value": "#02182E",
           "type": "color",
-          "description": "WCAG: 1.25 Opacity: 1"
+          "description": "WCAG: 1.17 Opacity: 1"
         },
         "500": {
           "value": "#02203D",
           "type": "color",
-          "description": "WCAG: 1.5 Opacity: 1"
+          "description": "WCAG: 1.28 Opacity: 1"
         },
         "600": {
           "value": "hsl(2, 100%, 26%, 1)",

@@ -243,7 +243,7 @@ object LightColorTokens {
     val colorGreen600 = Color(0xff71d7ae)
     val colorGreen700 = Color(0xff0bc491)
     val colorGreen800 = Color(0xff009b78)
-    val colorGreen900 = Color(0xff2d8659)
+    val colorGreen900 = Color(0xff2a7d53)
     val colorLime100 = Color(0xfff8fdf6)
     val colorLime1000 = Color(0xff006e00)
     val colorLime1100 = Color(0xff47663b)
